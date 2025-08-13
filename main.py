@@ -430,7 +430,7 @@ async def gemini(interaction : discord.Interaction,message : str):
     try:
         lengh = []
         response = requests.post(
-        'https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent',
+        'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent',
         params=params,
         headers=headers,
         json=json_data,
