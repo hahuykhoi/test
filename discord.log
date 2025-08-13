@@ -1,0 +1,8 @@
+[2025-01-14 10:56:25] [INFO    ] discord.client: logging in using static token
+[2025-01-14 10:56:27] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 9c8367a5fa2257188d1aac0d7adaa7c1).
+[2025-01-14 10:56:39] [INFO    ] discord.voice_state: Connecting to voice...
+[2025-01-14 10:56:39] [INFO    ] discord.voice_state: Starting voice handshake... (connection attempt 1)
+[2025-01-14 10:56:39] [INFO    ] discord.voice_state: Voice handshake complete. Endpoint found: hongkong11183.discord.media
+[2025-01-14 10:56:40] [INFO    ] discord.voice_state: Voice connection complete.
+[2025-01-14 10:56:45] [INFO    ] discord.player: ffmpeg process 22276 successfully terminated with return code of 3436169992.
+[2025-01-14 10:56:52] [INFO    ] discord.voice_state: The voice handshake is being terminated for Channel ID 1327677277756067875 (Guild ID 1327677276967534838)
